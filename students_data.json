@@ -1,0 +1,178 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "ism": "shaxruz fatullayev",
+      "telefon": "+998943265755",
+      "yosh": 19,
+      "prava": "B",
+      "guruh": "ertalab",
+      "sana": "2026-01-05T12:45:21.600Z"
+    },
+    {
+      "id": 2,
+      "ism": "Shaxruz fatullayev",
+      "telefon": "+998943265755",
+      "yosh": 19,
+      "prava": "B",
+      "guruh": "ertalab",
+      "sana": "2026-01-05T12:59:00.476Z"
+    },
+    {
+      "id": 3,
+      "ism": "Fatulayev Shaxruz",
+      "telefon": "+998500050718",
+      "yosh": 20,
+      "prava": "B",
+      "guruh": "kechki",
+      "sana": "2026-01-05T13:18:23.577Z"
+    },
+    {
+      "id": 4,
+      "yosh": 14,
+      "prava": "B",
+      "guruh": "ertalab",
+      "sana": "2026-01-05T14:29:29.265Z"
+    },
+    {
+      "id": 888208989,
+      "ism": "Farxod nematov",
+      "telefon": "+998934704018",
+      "yosh": 45,
+      "hujjat": "AC2018268",
+      "prava": "BC",
+      "guruh": "kechki",
+      "sana": "2026-01-05T14:55:30.280Z"
+    },
+    {
+      "id": 888208989,
+      "ism": "Shaxruz fatullatev",
+      "telefon": "+998943265755",
+      "yosh": 18,
+      "hujjat": "AC2018268",
+      "prava": "BC",
+      "guruh": "tushlik",
+      "sana": "2026-01-05T15:07:13.984Z"
+    },
+    {
+      "id": 6153787061,
+      "ism": "Mirjalol fatullayev",
+      "telefon": "+99850050718",
+      "yosh": 19,
+      "hujjat": "AD2691190",
+      "prava": "BC",
+      "guruh": "tushlik",
+      "sana": "2026-01-05T18:01:18.644Z"
+    },
+    {
+      "id": 1233117662,
+      "ism": "Shaxruz fatllayev",
+      "telefon": "+998943265755",
+      "yosh": 19,
+      "hujjat": "AD2896911",
+      "prava": "BC",
+      "guruh": "kechki",
+      "sana": "2026-01-05T18:22:53.012Z"
+    },
+    {
+      "id": 1233117662,
+      "ism": "shaxruz",
+      "telefon": "+998943365755",
+      "yosh": 18,
+      "hujjat": "AD2696911",
+      "prava": "A",
+      "guruh": "tushlik",
+      "sana": "2026-01-05T18:27:50.651Z"
+    },
+    {
+      "id": 1233117662,
+      "ism": "Shaxruz fatullayev",
+      "telefon": "+998943265755",
+      "yosh": 19,
+      "hujjat": "AD2526911",
+      "prava": "BC",
+      "guruh": "kechki",
+      "sana": "2026-01-05T18:43:45.505Z"
+    },
+    {
+      "id": 1233117662,
+      "ism": "shaxruz",
+      "telefon": "+998943265755",
+      "yosh": 19,
+      "hujjat": "AD2696911",
+      "prava": "A",
+      "guruh": "ertalab",
+      "sana": "2026-01-05T18:52:54.183Z"
+    },
+    {
+      "id": 1233117662,
+      "ism": "shaxruz",
+      "telefon": "+998776654345",
+      "yosh": 18,
+      "hujjat": "AD2997865",
+      "prava": "A",
+      "guruh": "ertalab",
+      "sana": "2026-01-05T19:10:43.098Z"
+    },
+    {
+      "id": 6444738248,
+      "ism": "Muxammatov nurmuhammad",
+      "telefon": "+998907122066",
+      "yosh": 21,
+      "hujjat": "AS1234255",
+      "prava": "A",
+      "guruh": "kechki",
+      "sana": "2026-01-05T19:10:46.549Z"
+    },
+    {
+      "id": 1233117662,
+      "ism": "shaxruz",
+      "telefon": "+998976543321",
+      "yosh": 19,
+      "hujjat": "AD2889876",
+      "prava": "A",
+      "guruh": "ertalab",
+      "sana": "2026-01-05T19:14:11.706Z"
+    },
+    {
+      "id": 1233117662,
+      "ism": "salom",
+      "telefon": "+99892665272",
+      "yosh": 10,
+      "hujjat": "AD2887289",
+      "prava": "A",
+      "guruh": "ertalab",
+      "sana": "2026-01-05T19:19:55.410Z"
+    },
+    {
+      "id": 1233117662,
+      "ism": "shaxruz",
+      "telefon": "+998943286866",
+      "yosh": 21,
+      "prava": "A",
+      "guruh": "ertalab",
+      "sana": "2026-01-05T19:29:03.796Z"
+    },
+    {
+      "id": 1233117662,
+      "ism": "shaxruz",
+      "telefon": "+998943265755",
+      "yosh": "18",
+      "photos": []
+    },
+    {
+      "id": 1233117662,
+      "ism": "shaxruz",
+      "telefon": "+998934678544",
+      "yosh": "25",
+      "photos": []
+    },
+    {
+      "id": 1233117662,
+      "ism": "shaxruz",
+      "telefon": "+998943265755",
+      "yosh": "37",
+      "photos": []
+    }
+  ]
+}
