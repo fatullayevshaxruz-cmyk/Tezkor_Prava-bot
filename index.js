@@ -5,10 +5,21 @@
 const { Telegraf, Markup } = require('telegraf');
 const fs = require('fs').promises;
 const path = require('path');
+const express = require('express');
 const { BOT_TOKEN, ADMIN_ID, CHANNEL_ID } = require('./config');
 
 /* ========== BOT ========== */
 const bot = new Telegraf(BOT_TOKEN);
+
+const app = express();
+app.get('/', (_, res) => {
+  res.send('Tezkor-Prava bot ishga tushdi');
+});
+
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+  console.log(`Server is running on port ${PORT}`);
+});
 
 /* ========== DB ========== */
 const DB_FILE = path.join(__dirname, 'users.json');
